@@ -64,6 +64,7 @@ The notebook reads two CSV files:
   ------------------------------------- -----------------------------------
   `Rainfall_1901_2016_PAK.csv`          Monthly rainfall records for
                                         Pakistan
+                                        
   `Tempreture_1901_2016_Pakistan.csv`   Monthly temperature records for
                                         Pakistan
 
