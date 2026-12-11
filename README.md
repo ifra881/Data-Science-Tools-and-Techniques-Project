@@ -165,37 +165,28 @@ A time-based split is used instead of a random split to preserve the
 order of historical observations and provide a more realistic evaluation
 on later data.
 
-## Requirements
 
-Install the following Python libraries in your environment:
+# Pakistan Monsoon Rainfall Prediction Dashboard
 
-``` bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-```
+## What is included
+- `app.py`: a simple Streamlit dashboard.
 
-You can also use Anaconda or another Python environment manager,
-provided these libraries are available.
+## Models used
+1. Random Forest Regressor — predicts monthly rainfall in millimetres.
+2. Logistic Regression — predicts Normal rainfall or High rainfall.
 
-## How to Run
+These are the two best-selected models recorded in the uploaded notebook (regression selected by lowest RMSE; classification selected by highest recall).
 
-1.  Download or clone the project files.
+## How to run
+1. Open the updated notebook and run it from the beginning through the final **Export models** cell.
+2. Confirm that `rainfall_models.joblib` is created.
+3. Put `rainfall_models.joblib` in the same folder as `app.py`.
+4. Open a terminal in that folder and run:
 
-2.  Keep the notebook and both CSV datasets in the same directory.
-
-3.  Install the required libraries.
-
-4.  Open a terminal in the project directory.
-
-5.  Start Jupyter Notebook:
-
-    ``` bash
-    jupyter notebook
-    ```
-
-6.  Open `Pakistan_Monsoon_Rainfall_Project.ipynb`.
-
-7.  Run the notebook cells from top to bottom.
-
+   ```bash
+   pip install -r requirements.txt
+   streamlit run app.py
+   ```
 
 ## Scope and Limitations
 
